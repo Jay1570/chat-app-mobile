@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'socket_event.dart';
@@ -9,6 +9,7 @@ part of 'socket_event.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $SocketEventCopyWith<SocketEvent> get copyWith => _$SocketEventCopyWithImpl<Sock
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SocketEvent&&(identical(other.event, event) || other.event == event)&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as SocketEvent;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SocketEvent&&(identical(other.event, _this.event) || other.event == _this.event)&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,event,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as SocketEvent;
+  return Object.hash(runtimeType,_this.event,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'SocketEvent(event: $event, data: $data)';
+  final _this = this as SocketEvent;
+  return 'SocketEvent(event: ${_this.event}, data: ${_this.data})';
 }
 
 
@@ -66,7 +72,7 @@ class _$SocketEventCopyWithImpl<$Res>
 /// Create a copy of SocketEvent
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? event = null,Object? data = null,}) {
-  return _then(_self.copyWith(
+  return _then(SocketEvent(
 event: null == event ? _self.event : event // ignore: cast_nullable_to_non_nullable
 as String,data: null == data ? _self.data : data // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>,
@@ -210,7 +216,7 @@ return $default(_that.event,_that.data);case _:
 @JsonSerializable()
 
 class _SocketEvent implements SocketEvent {
-  const _SocketEvent({required this.event, required final  Map<String, dynamic> data}): _data = data;
+  const _SocketEvent({required this.event, required  Map<String, dynamic> data}): _data = data;
   factory _SocketEvent.fromJson(Map<String, dynamic> json) => _$SocketEventFromJson(json);
 
 @override final  String event;
@@ -235,16 +241,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SocketEvent&&(identical(other.event, event) || other.event == event)&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SocketEvent&&(identical(other.event, event) || other.event == event)&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,event,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,event,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'SocketEvent(event: $event, data: $data)';
+    return 'SocketEvent(event: $event, data: $data)';
 }
 
 

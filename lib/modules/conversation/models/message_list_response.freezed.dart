@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'message_list_response.dart';
@@ -9,6 +9,7 @@ part of 'message_list_response.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $MessageListResponseCopyWith<MessageListResponse> get copyWith => _$MessageListR
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MessageListResponse&&const DeepCollectionEquality().equals(other.messages, messages)&&const DeepCollectionEquality().equals(other.readStatus, readStatus)&&(identical(other.conversation, conversation) || other.conversation == conversation));
+  final _this = this as MessageListResponse;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MessageListResponse&&const DeepCollectionEquality().equals(other.messages, _this.messages)&&const DeepCollectionEquality().equals(other.readStatus, _this.readStatus)&&(identical(other.conversation, _this.conversation) || other.conversation == _this.conversation));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(messages),const DeepCollectionEquality().hash(readStatus),conversation);
+int get hashCode {
+  final _this = this as MessageListResponse;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.messages),const DeepCollectionEquality().hash(_this.readStatus),_this.conversation);
+}
 
 @override
 String toString() {
-  return 'MessageListResponse(messages: $messages, readStatus: $readStatus, conversation: $conversation)';
+  final _this = this as MessageListResponse;
+  return 'MessageListResponse(messages: ${_this.messages}, readStatus: ${_this.readStatus}, conversation: ${_this.conversation})';
 }
 
 
@@ -66,7 +72,7 @@ class _$MessageListResponseCopyWithImpl<$Res>
 /// Create a copy of MessageListResponse
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? messages = null,Object? readStatus = null,Object? conversation = null,}) {
-  return _then(_self.copyWith(
+  return _then(MessageListResponse(
 messages: null == messages ? _self.messages : messages // ignore: cast_nullable_to_non_nullable
 as List<Message>,readStatus: null == readStatus ? _self.readStatus : readStatus // ignore: cast_nullable_to_non_nullable
 as List<ReadStatus>,conversation: null == conversation ? _self.conversation : conversation // ignore: cast_nullable_to_non_nullable
@@ -220,7 +226,7 @@ return $default(_that.messages,_that.readStatus,_that.conversation);case _:
 @JsonSerializable()
 
 class _MessageListResponse implements MessageListResponse {
-  const _MessageListResponse({required final  List<Message> messages, required final  List<ReadStatus> readStatus, required this.conversation}): _messages = messages,_readStatus = readStatus;
+  const _MessageListResponse({required  List<Message> messages, required  List<ReadStatus> readStatus, required this.conversation}): _messages = messages,_readStatus = readStatus;
   factory _MessageListResponse.fromJson(Map<String, dynamic> json) => _$MessageListResponseFromJson(json);
 
  final  List<Message> _messages;
@@ -252,16 +258,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MessageListResponse&&const DeepCollectionEquality().equals(other._messages, _messages)&&const DeepCollectionEquality().equals(other._readStatus, _readStatus)&&(identical(other.conversation, conversation) || other.conversation == conversation));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MessageListResponse&&const DeepCollectionEquality().equals(other.messages, _messages)&&const DeepCollectionEquality().equals(other.readStatus, _readStatus)&&(identical(other.conversation, conversation) || other.conversation == conversation));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_messages),const DeepCollectionEquality().hash(_readStatus),conversation);
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_messages),const DeepCollectionEquality().hash(_readStatus),conversation);
+}
 
 @override
 String toString() {
-  return 'MessageListResponse(messages: $messages, readStatus: $readStatus, conversation: $conversation)';
+    return 'MessageListResponse(messages: $messages, readStatus: $readStatus, conversation: $conversation)';
 }
 
 

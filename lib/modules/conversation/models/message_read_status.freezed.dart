@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'message_read_status.dart';
@@ -9,6 +9,7 @@ part of 'message_read_status.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ReadStatusCopyWith<ReadStatus> get copyWith => _$ReadStatusCopyWithImpl<ReadSta
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReadStatus&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.lastReadAt, lastReadAt) || other.lastReadAt == lastReadAt));
+  final _this = this as ReadStatus;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReadStatus&&(identical(other.userId, _this.userId) || other.userId == _this.userId)&&(identical(other.lastReadAt, _this.lastReadAt) || other.lastReadAt == _this.lastReadAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,userId,lastReadAt);
+int get hashCode {
+  final _this = this as ReadStatus;
+  return Object.hash(runtimeType,_this.userId,_this.lastReadAt);
+}
 
 @override
 String toString() {
-  return 'ReadStatus(userId: $userId, lastReadAt: $lastReadAt)';
+  final _this = this as ReadStatus;
+  return 'ReadStatus(userId: ${_this.userId}, lastReadAt: ${_this.lastReadAt})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ReadStatusCopyWithImpl<$Res>
 /// Create a copy of ReadStatus
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? userId = null,Object? lastReadAt = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReadStatus(
 userId: null == userId ? _self.userId : userId // ignore: cast_nullable_to_non_nullable
 as String,lastReadAt: freezed == lastReadAt ? _self.lastReadAt : lastReadAt // ignore: cast_nullable_to_non_nullable
 as String?,
@@ -229,16 +235,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReadStatus&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.lastReadAt, lastReadAt) || other.lastReadAt == lastReadAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReadStatus&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.lastReadAt, lastReadAt) || other.lastReadAt == lastReadAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,userId,lastReadAt);
+int get hashCode {
+    return Object.hash(runtimeType,userId,lastReadAt);
+}
 
 @override
 String toString() {
-  return 'ReadStatus(userId: $userId, lastReadAt: $lastReadAt)';
+    return 'ReadStatus(userId: $userId, lastReadAt: $lastReadAt)';
 }
 
 

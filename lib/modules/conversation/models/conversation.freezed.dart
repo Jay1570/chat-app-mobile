@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'conversation.dart';
@@ -9,6 +9,7 @@ part of 'conversation.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ConversationCopyWith<Conversation> get copyWith => _$ConversationCopyWithImpl<C
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Conversation&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.type, type) || other.type == type)&&(identical(other.lastMessage, lastMessage) || other.lastMessage == lastMessage)&&(identical(other.lastMessageByUserId, lastMessageByUserId) || other.lastMessageByUserId == lastMessageByUserId)&&(identical(other.lastMessageByUser, lastMessageByUser) || other.lastMessageByUser == lastMessageByUser)&&(identical(other.lastMessageAt, lastMessageAt) || other.lastMessageAt == lastMessageAt)&&(identical(other.unreadCount, unreadCount) || other.unreadCount == unreadCount)&&const DeepCollectionEquality().equals(other.otherUsers, otherUsers));
+  final _this = this as Conversation;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Conversation&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.lastMessage, _this.lastMessage) || other.lastMessage == _this.lastMessage)&&(identical(other.lastMessageByUserId, _this.lastMessageByUserId) || other.lastMessageByUserId == _this.lastMessageByUserId)&&(identical(other.lastMessageByUser, _this.lastMessageByUser) || other.lastMessageByUser == _this.lastMessageByUser)&&(identical(other.lastMessageAt, _this.lastMessageAt) || other.lastMessageAt == _this.lastMessageAt)&&(identical(other.unreadCount, _this.unreadCount) || other.unreadCount == _this.unreadCount)&&const DeepCollectionEquality().equals(other.otherUsers, _this.otherUsers));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,name,type,lastMessage,lastMessageByUserId,lastMessageByUser,lastMessageAt,unreadCount,const DeepCollectionEquality().hash(otherUsers));
+int get hashCode {
+  final _this = this as Conversation;
+  return Object.hash(runtimeType,_this.id,_this.name,_this.type,_this.lastMessage,_this.lastMessageByUserId,_this.lastMessageByUser,_this.lastMessageAt,_this.unreadCount,const DeepCollectionEquality().hash(_this.otherUsers));
+}
 
 @override
 String toString() {
-  return 'Conversation(id: $id, name: $name, type: $type, lastMessage: $lastMessage, lastMessageByUserId: $lastMessageByUserId, lastMessageByUser: $lastMessageByUser, lastMessageAt: $lastMessageAt, unreadCount: $unreadCount, otherUsers: $otherUsers)';
+  final _this = this as Conversation;
+  return 'Conversation(id: ${_this.id}, name: ${_this.name}, type: ${_this.type}, lastMessage: ${_this.lastMessage}, lastMessageByUserId: ${_this.lastMessageByUserId}, lastMessageByUser: ${_this.lastMessageByUser}, lastMessageAt: ${_this.lastMessageAt}, unreadCount: ${_this.unreadCount}, otherUsers: ${_this.otherUsers})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ConversationCopyWithImpl<$Res>
 /// Create a copy of Conversation
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? name = null,Object? type = null,Object? lastMessage = freezed,Object? lastMessageByUserId = freezed,Object? lastMessageByUser = freezed,Object? lastMessageAt = freezed,Object? unreadCount = null,Object? otherUsers = null,}) {
-  return _then(_self.copyWith(
+  return _then(Conversation(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
@@ -229,7 +235,7 @@ return $default(_that.id,_that.name,_that.type,_that.lastMessage,_that.lastMessa
 @JsonSerializable()
 
 class _Conversation implements Conversation {
-  const _Conversation({required this.id, required this.name, required this.type, this.lastMessage, this.lastMessageByUserId, this.lastMessageByUser, this.lastMessageAt, @IntConverter() required this.unreadCount, required final  List<BasicUser> otherUsers}): _otherUsers = otherUsers;
+  const _Conversation({required this.id, required this.name, required this.type, this.lastMessage, this.lastMessageByUserId, this.lastMessageByUser, this.lastMessageAt, @IntConverter() required this.unreadCount, required  List<BasicUser> otherUsers}): _otherUsers = otherUsers;
   factory _Conversation.fromJson(Map<String, dynamic> json) => _$ConversationFromJson(json);
 
 @override final  String id;
@@ -261,16 +267,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Conversation&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.type, type) || other.type == type)&&(identical(other.lastMessage, lastMessage) || other.lastMessage == lastMessage)&&(identical(other.lastMessageByUserId, lastMessageByUserId) || other.lastMessageByUserId == lastMessageByUserId)&&(identical(other.lastMessageByUser, lastMessageByUser) || other.lastMessageByUser == lastMessageByUser)&&(identical(other.lastMessageAt, lastMessageAt) || other.lastMessageAt == lastMessageAt)&&(identical(other.unreadCount, unreadCount) || other.unreadCount == unreadCount)&&const DeepCollectionEquality().equals(other._otherUsers, _otherUsers));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Conversation&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.type, type) || other.type == type)&&(identical(other.lastMessage, lastMessage) || other.lastMessage == lastMessage)&&(identical(other.lastMessageByUserId, lastMessageByUserId) || other.lastMessageByUserId == lastMessageByUserId)&&(identical(other.lastMessageByUser, lastMessageByUser) || other.lastMessageByUser == lastMessageByUser)&&(identical(other.lastMessageAt, lastMessageAt) || other.lastMessageAt == lastMessageAt)&&(identical(other.unreadCount, unreadCount) || other.unreadCount == unreadCount)&&const DeepCollectionEquality().equals(other.otherUsers, _otherUsers));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,name,type,lastMessage,lastMessageByUserId,lastMessageByUser,lastMessageAt,unreadCount,const DeepCollectionEquality().hash(_otherUsers));
+int get hashCode {
+    return Object.hash(runtimeType,id,name,type,lastMessage,lastMessageByUserId,lastMessageByUser,lastMessageAt,unreadCount,const DeepCollectionEquality().hash(_otherUsers));
+}
 
 @override
 String toString() {
-  return 'Conversation(id: $id, name: $name, type: $type, lastMessage: $lastMessage, lastMessageByUserId: $lastMessageByUserId, lastMessageByUser: $lastMessageByUser, lastMessageAt: $lastMessageAt, unreadCount: $unreadCount, otherUsers: $otherUsers)';
+    return 'Conversation(id: $id, name: $name, type: $type, lastMessage: $lastMessage, lastMessageByUserId: $lastMessageByUserId, lastMessageByUser: $lastMessageByUser, lastMessageAt: $lastMessageAt, unreadCount: $unreadCount, otherUsers: $otherUsers)';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'message_state.dart';
@@ -9,6 +9,7 @@ part of 'message_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -25,16 +26,21 @@ $MessageStateCopyWith<MessageState> get copyWith => _$MessageStateCopyWithImpl<M
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MessageState&&const DeepCollectionEquality().equals(other.messages, messages)&&const DeepCollectionEquality().equals(other.readStatus, readStatus)&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&(identical(other.isLoadingMore, isLoadingMore) || other.isLoadingMore == isLoadingMore)&&(identical(other.error, error) || other.error == error)&&(identical(other.nextCursor, nextCursor) || other.nextCursor == nextCursor)&&(identical(other.conversation, conversation) || other.conversation == conversation)&&(identical(other.message, message) || other.message == message)&&(identical(other.isSending, isSending) || other.isSending == isSending));
+  final _this = this as MessageState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MessageState&&const DeepCollectionEquality().equals(other.messages, _this.messages)&&const DeepCollectionEquality().equals(other.readStatus, _this.readStatus)&&(identical(other.isLoading, _this.isLoading) || other.isLoading == _this.isLoading)&&(identical(other.isLoadingMore, _this.isLoadingMore) || other.isLoadingMore == _this.isLoadingMore)&&(identical(other.error, _this.error) || other.error == _this.error)&&(identical(other.nextCursor, _this.nextCursor) || other.nextCursor == _this.nextCursor)&&(identical(other.conversation, _this.conversation) || other.conversation == _this.conversation)&&(identical(other.message, _this.message) || other.message == _this.message)&&(identical(other.isSending, _this.isSending) || other.isSending == _this.isSending));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(messages),const DeepCollectionEquality().hash(readStatus),isLoading,isLoadingMore,error,nextCursor,conversation,message,isSending);
+int get hashCode {
+  final _this = this as MessageState;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.messages),const DeepCollectionEquality().hash(_this.readStatus),_this.isLoading,_this.isLoadingMore,_this.error,_this.nextCursor,_this.conversation,_this.message,_this.isSending);
+}
 
 @override
 String toString() {
-  return 'MessageState(messages: $messages, readStatus: $readStatus, isLoading: $isLoading, isLoadingMore: $isLoadingMore, error: $error, nextCursor: $nextCursor, conversation: $conversation, message: $message, isSending: $isSending)';
+  final _this = this as MessageState;
+  return 'MessageState(messages: ${_this.messages}, readStatus: ${_this.readStatus}, isLoading: ${_this.isLoading}, isLoadingMore: ${_this.isLoadingMore}, error: ${_this.error}, nextCursor: ${_this.nextCursor}, conversation: ${_this.conversation}, message: ${_this.message}, isSending: ${_this.isSending})';
 }
 
 
@@ -63,7 +69,7 @@ class _$MessageStateCopyWithImpl<$Res>
 /// Create a copy of MessageState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? messages = null,Object? readStatus = null,Object? isLoading = null,Object? isLoadingMore = null,Object? error = freezed,Object? nextCursor = freezed,Object? conversation = freezed,Object? message = null,Object? isSending = null,}) {
-  return _then(_self.copyWith(
+  return _then(MessageState(
 messages: null == messages ? _self.messages : messages // ignore: cast_nullable_to_non_nullable
 as List<Message>,readStatus: null == readStatus ? _self.readStatus : readStatus // ignore: cast_nullable_to_non_nullable
 as List<ReadStatus>,isLoading: null == isLoading ? _self.isLoading : isLoading // ignore: cast_nullable_to_non_nullable
@@ -226,7 +232,7 @@ return $default(_that.messages,_that.readStatus,_that.isLoading,_that.isLoadingM
 
 
 class _MessageState extends MessageState {
-  const _MessageState({final  List<Message> messages = const [], final  List<ReadStatus> readStatus = const [], this.isLoading = false, this.isLoadingMore = false, this.error, this.nextCursor, this.conversation, this.message = "", this.isSending = false}): _messages = messages,_readStatus = readStatus,super._();
+  const _MessageState({ List<Message> messages = const [],  List<ReadStatus> readStatus = const [], this.isLoading = false, this.isLoadingMore = false, this.error, this.nextCursor, this.conversation, this.message = "", this.isSending = false}): _messages = messages,_readStatus = readStatus,super._();
   
 
  final  List<Message> _messages;
@@ -261,16 +267,18 @@ _$MessageStateCopyWith<_MessageState> get copyWith => __$MessageStateCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MessageState&&const DeepCollectionEquality().equals(other._messages, _messages)&&const DeepCollectionEquality().equals(other._readStatus, _readStatus)&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&(identical(other.isLoadingMore, isLoadingMore) || other.isLoadingMore == isLoadingMore)&&(identical(other.error, error) || other.error == error)&&(identical(other.nextCursor, nextCursor) || other.nextCursor == nextCursor)&&(identical(other.conversation, conversation) || other.conversation == conversation)&&(identical(other.message, message) || other.message == message)&&(identical(other.isSending, isSending) || other.isSending == isSending));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MessageState&&const DeepCollectionEquality().equals(other.messages, _messages)&&const DeepCollectionEquality().equals(other.readStatus, _readStatus)&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&(identical(other.isLoadingMore, isLoadingMore) || other.isLoadingMore == isLoadingMore)&&(identical(other.error, error) || other.error == error)&&(identical(other.nextCursor, nextCursor) || other.nextCursor == nextCursor)&&(identical(other.conversation, conversation) || other.conversation == conversation)&&(identical(other.message, message) || other.message == message)&&(identical(other.isSending, isSending) || other.isSending == isSending));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_messages),const DeepCollectionEquality().hash(_readStatus),isLoading,isLoadingMore,error,nextCursor,conversation,message,isSending);
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_messages),const DeepCollectionEquality().hash(_readStatus),isLoading,isLoadingMore,error,nextCursor,conversation,message,isSending);
+}
 
 @override
 String toString() {
-  return 'MessageState(messages: $messages, readStatus: $readStatus, isLoading: $isLoading, isLoadingMore: $isLoadingMore, error: $error, nextCursor: $nextCursor, conversation: $conversation, message: $message, isSending: $isSending)';
+    return 'MessageState(messages: $messages, readStatus: $readStatus, isLoading: $isLoading, isLoadingMore: $isLoadingMore, error: $error, nextCursor: $nextCursor, conversation: $conversation, message: $message, isSending: $isSending)';
 }
 
 
