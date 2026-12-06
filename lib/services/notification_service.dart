@@ -39,26 +39,23 @@ class NotificationService {
         return;
       }
 
-      final token = await messaging.getToken(
+      _tokenRefreshSub = messaging.onRegistered.listen((
+        String installationId,
+      ) async {
+        if (installationId.isEmpty) {
+          debugPrint('FCM token empty — will retry on next initialize() call');
+          return;
+        }
+
+        _cachedToken = installationId;
+        await onToken(installationId);
+      });
+
+      await messaging.register(
         vapidKey: kIsWeb
             ? "BDLGs4p_DyPl11WgsQrfVCYhUKFB6lAxDNrBzx57tCHHSvs5J7NejSiEKBlrnI7ApD_CGg2PN4zXB5hkiMIl8F0"
             : null,
-      );
-
-      if (token == null || token.isEmpty) {
-        debugPrint('FCM token empty — will retry on next initialize() call');
-        return;
-      }
-
-      _cachedToken = token;
-      await onToken(token);
-
-      _tokenRefreshSub = messaging.onTokenRefresh.listen((t) async {
-        if (t.isNotEmpty) {
-          _cachedToken = t;
-          await onToken(t);
-        }
-      });
+      );      
 
       _messageSub = FirebaseMessaging.onMessage.listen((message) {
         debugPrint("Notification received: ${message.notification?.title}");
@@ -75,7 +72,7 @@ class NotificationService {
     required Future<void> Function() deleteToken,
   }) async {
     if (!kIsWeb && defaultTargetPlatform == TargetPlatform.linux) return;
-    await FirebaseMessaging.instance.deleteToken();
+    await FirebaseMessaging.instance.unregister();
     _cachedToken = null;
     await deleteToken();
     await dispose();
